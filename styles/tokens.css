@@ -1,0 +1,120 @@
+/*
+ * The three FreeHit styles. A style changes colours, type, corners and motion,
+ * never layout. <html data-style> is set before first paint (lib/styles.ts).
+ *
+ * Colour roles
+ *   --bg  page          --sf  card surface     --sf2 raised/inset surface
+ *   --ln  hairlines     --tx  text             --mu  muted text
+ *   --ac  accent        --act text on accent   --aci accent used as ink
+ *   --live live/wicket red
+ *   --b*  ball chips: 0 dot, 1 runs, 4 four, 6 six, w wicket (t = text, b = border)
+ */
+
+:root,
+[data-style='floodlights'] {
+  color-scheme: dark;
+  --bg: #0a0c10;
+  --sf: #12151b;
+  --sf2: #1a1e26;
+  --ln: #232833;
+  --tx: #f2f4f7;
+  --mu: #8b93a1;
+  --ac: #c6f432;
+  --act: #0a0c10;
+  --aci: #c6f432;
+  --live: #ff4d5e;
+  --nav: rgb(22 26 33 / 0.94);
+  --b0: #252a34;
+  --b0t: #8b93a1;
+  --b1: #1c2029;
+  --b1t: #f2f4f7;
+  --b1b: #2e3440;
+  --b4: #2563eb;
+  --b4t: #ffffff;
+  --b6: #f97316;
+  --b6t: #0a0c10;
+  --bw: #e11d48;
+  --bwt: #ffffff;
+  --r: 20px;
+  --rs: 12px;
+  --rc: 999px;
+  --fh: var(--font-inter), system-ui, sans-serif;
+  --fb: var(--font-inter), system-ui, sans-serif;
+  --fn: var(--font-jbmono), ui-monospace, monospace;
+  --ft: var(--font-jbmono), ui-monospace, monospace;
+  --hw: 700;
+  --hls: -0.01em;
+  --team-ink: var(--tid);
+}
+
+[data-style='classic'] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --sf: #ffffff;
+  --sf2: #f7f7f5;
+  --ln: #e6e6e2;
+  --tx: #111111;
+  --mu: #6b6b6b;
+  --ac: #111111;
+  --act: #ffffff;
+  --aci: #111111;
+  --live: #b3261e;
+  --nav: rgb(255 255 255 / 0.97);
+  --b0: #ffffff;
+  --b0t: #8a8a86;
+  --b1: #ffffff;
+  --b1t: #111111;
+  --b1b: #d6d6d2;
+  --b4: #ffffff;
+  --b4t: #111111;
+  --b6: #ffffff;
+  --b6t: #111111;
+  --bw: #ffffff;
+  --bwt: #b3261e;
+  --r: 8px;
+  --rs: 6px;
+  --rc: 6px;
+  --fh: var(--font-serif), Georgia, serif;
+  --fb: var(--font-inter), system-ui, sans-serif;
+  --fn: var(--font-serif), Georgia, serif;
+  --ft: var(--font-inter), system-ui, sans-serif;
+  --hw: 600;
+  --hls: 0;
+  --team-ink: var(--tx);
+}
+
+[data-style='pulse'] {
+  color-scheme: dark;
+  --bg: #0b0b10;
+  --sf: #15151d;
+  --sf2: #1e1e29;
+  --ln: #2a2a37;
+  --tx: #f5f5fa;
+  --mu: #9a9aae;
+  --ac: #ff5b3a;
+  --act: #160602;
+  --aci: #ff7a5c;
+  --live: #ff5b3a;
+  --nav: rgb(30 30 41 / 0.96);
+  --b0: #1e1e29;
+  --b0t: #9a9aae;
+  --b1: #1e1e29;
+  --b1t: #f5f5fa;
+  --b1b: #34344a;
+  --b4: #38bdf8;
+  --b4t: #04121a;
+  --b6: #fbbf24;
+  --b6t: #1a1300;
+  --bw: #e11d48;
+  --bwt: #ffffff;
+  --r: 26px;
+  --rs: 16px;
+  --rc: 999px;
+  --fh: var(--font-unbounded), system-ui, sans-serif;
+  --fb: var(--font-manrope), system-ui, sans-serif;
+  --fn: var(--font-unbounded), system-ui, sans-serif;
+  --ft: var(--font-manrope), system-ui, sans-serif;
+  --hw: 700;
+  --hls: -0.02em;
+  --team-ink: var(--tid);
+}

@@ -419,7 +419,16 @@ Player pages · ICC rankings page · search results · push alerts for followed 
 
 ---
 
-## 15. Open decisions
+## 15. Progress
+
+| Stage | Status |
+|---|---|
+| 0 · Foundations | Code done (PR #1). Waiting on Vercel import + Upstash + API keys |
+| 1 · Design system and shell | Done with sample data. Passes the device matrix: 12 widths (320–2560) × 10 pages × 3 styles, no overflow, no console errors |
+
+Decided during Stage 1: on laptops/desktops (≥ 1024 px) navigation sits in the top bar (Pulse keeps its pill shape there); the bottom bar is for phones and tablets.
+
+## 16. Open decisions
 - Final name (FreeHit is the working name).
 - Whether to pay for Sportmonks (~€29) at launch for ~3 s T20 updates, or start on its free plan.
 - Exact Test/ODI coverage of Sportmonks Major vs World (check before any upgrade).
