@@ -1,0 +1,861 @@
+{
+  "data": {
+    "id": "09dba477-11e4-436f-888a-f50d835de2be",
+    "name": "India vs Sri Lanka, 2nd ODI, Sri Lanka tour of India, 2026",
+    "status": "India won by 96 runs",
+    "venue": "M. Chinnaswamy Stadium, Bengaluru",
+    "date": "2026-12-16",
+    "dateTimeGMT": "2026-12-16T08:30:00",
+    "teams": ["India", "Sri Lanka"],
+    "teamInfo": [
+      {
+        "name": "India",
+        "shortname": "IND",
+        "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48"
+      },
+      {
+        "name": "Sri Lanka",
+        "shortname": "SL",
+        "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48"
+      }
+    ],
+    "score": [
+      {
+        "r": 397,
+        "w": 8,
+        "o": 50,
+        "inning": "India Inning 1"
+      },
+      {
+        "r": 301,
+        "w": 10,
+        "o": 39.4,
+        "inning": "Sri Lanka Inning 1"
+      }
+    ],
+    "tossWinner": "sri lanka",
+    "tossChoice": "bowl",
+    "matchWinner": "India",
+    "series_id": "f0606c40-1204-4b50-9f40-bad18975c8ba",
+    "scorecard": [
+      {
+        "batting": [
+          {
+            "batsman": {
+              "id": "b614b0cf-60b5-4f83-8947-3a9999af16d7",
+              "name": "Rohit Sharma",
+              "cricbuzz_id": "1475202"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "75fb3972-0436-40ee-bf45-73b1dba7b53e",
+              "name": "Dushmantha Chameera",
+              "cricbuzz_id": "8393"
+            },
+            "catcher": {
+              "id": "c4053b82-f43f-4504-925a-f737e917505b",
+              "name": "Pavan Rathnayake",
+              "cricbuzz_id": "15081"
+            },
+            "dismissal-text": "c Pavan Rathnayake b Dushmantha Chameera",
+            "r": 179,
+            "b": 122,
+            "4s": 16,
+            "6s": 11,
+            "sr": 146.72
+          },
+          {
+            "batsman": {
+              "id": "7263e990-a9e9-4829-8adf-760d18d1315c",
+              "name": "Shubman Gill",
+              "cricbuzz_id": "11808"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "883ccb1f-2108-4a3b-bf0a-4148bc3c2b49",
+              "name": "Dunith Wellalage",
+              "cricbuzz_id": "14251"
+            },
+            "catcher": {
+              "id": "ba4ba8aa-3ebb-431a-83a9-a78844a68e26",
+              "name": "Wanindu Hasaranga",
+              "cricbuzz_id": "10926"
+            },
+            "dismissal-text": "c Wanindu Hasaranga b Dunith Wellalage",
+            "r": 52,
+            "b": 50,
+            "4s": 6,
+            "6s": 1,
+            "sr": 104
+          },
+          {
+            "batsman": {
+              "id": "c61d247d-7f77-452c-b495-2813a9cd0ac4",
+              "name": "Virat Kohli",
+              "cricbuzz_id": "1413"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "catcher": {
+              "id": "883ccb1f-2108-4a3b-bf0a-4148bc3c2b49",
+              "name": "Dunith Wellalage",
+              "cricbuzz_id": "14251"
+            },
+            "dismissal-text": "c Dunith Wellalage b Dilshan Madushanka",
+            "r": 11,
+            "b": 12,
+            "4s": 1,
+            "6s": 0,
+            "sr": 91.67
+          },
+          {
+            "batsman": {
+              "id": "9ae68636-48d9-488f-8adc-e62a19815d85",
+              "name": "Ishan Kishan",
+              "cricbuzz_id": "10276"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "catcher": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "dismissal-text": "c Dasun Shanaka b Dilshan Madushanka",
+            "r": 64,
+            "b": 46,
+            "4s": 8,
+            "6s": 2,
+            "sr": 139.13
+          },
+          {
+            "batsman": {
+              "id": "a034346c-b408-4d29-a0f0-8b12430be28e",
+              "name": "KL Rahul",
+              "cricbuzz_id": "8733"
+            },
+            "dismissal": "bowled",
+            "bowler": {
+              "id": "841b1222-d086-48e7-9ff9-33246b343f25",
+              "name": "Asitha Fernando",
+              "cricbuzz_id": "10938"
+            },
+            "dismissal-text": "b Asitha Fernando",
+            "r": 34,
+            "b": 27,
+            "4s": 2,
+            "6s": 1,
+            "sr": 125.93
+          },
+          {
+            "batsman": {
+              "id": "309d3ffd-3d06-460d-9427-c559a604d471",
+              "name": "Washington Sundar",
+              "cricbuzz_id": "10945"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "841b1222-d086-48e7-9ff9-33246b343f25",
+              "name": "Asitha Fernando",
+              "cricbuzz_id": "10938"
+            },
+            "catcher": {
+              "id": "bbbf3b4e-dbc3-4f2a-986d-1a0227ea5a06",
+              "name": "Pathum Nissanka",
+              "cricbuzz_id": "13682"
+            },
+            "dismissal-text": "c Pathum Nissanka b Asitha Fernando",
+            "r": 12,
+            "b": 9,
+            "4s": 2,
+            "6s": 0,
+            "sr": 133.33
+          },
+          {
+            "batsman": {
+              "id": "5bf98798-b2b0-47d2-b799-5307c0fd4936",
+              "name": "Nitish Kumar Reddy",
+              "cricbuzz_id": "14701"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "catcher": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "dismissal-text": "c Dilshan Madushanka b Dasun Shanaka",
+            "r": 29,
+            "b": 24,
+            "4s": 0,
+            "6s": 1,
+            "sr": 120.83
+          },
+          {
+            "batsman": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "dismissal-text": "not out",
+            "r": 6,
+            "b": 6,
+            "4s": 0,
+            "6s": 0,
+            "sr": 100
+          },
+          {
+            "batsman": {
+              "id": "48da9a39-30d0-4b7d-9f61-44d221b653fa",
+              "name": "Gurnoor Brar",
+              "cricbuzz_id": "22141"
+            },
+            "dismissal": "bowled",
+            "bowler": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "dismissal-text": "b Dasun Shanaka",
+            "r": 0,
+            "b": 3,
+            "4s": 0,
+            "6s": 0,
+            "sr": 0
+          },
+          {
+            "batsman": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            },
+            "dismissal-text": "not out",
+            "r": 0,
+            "b": 1,
+            "4s": 0,
+            "6s": 0,
+            "sr": 0
+          }
+        ],
+        "bowling": [
+          {
+            "bowler": {
+              "id": "841b1222-d086-48e7-9ff9-33246b343f25",
+              "name": "Asitha Fernando",
+              "cricbuzz_id": "10938"
+            },
+            "o": 10,
+            "m": 0,
+            "r": 73,
+            "w": 2,
+            "nb": 0,
+            "wd": 5,
+            "eco": 7.3
+          },
+          {
+            "bowler": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "o": 10,
+            "m": 0,
+            "r": 78,
+            "w": 2,
+            "nb": 0,
+            "wd": 3,
+            "eco": 7.8
+          },
+          {
+            "bowler": {
+              "id": "883ccb1f-2108-4a3b-bf0a-4148bc3c2b49",
+              "name": "Dunith Wellalage",
+              "cricbuzz_id": "14251"
+            },
+            "o": 5,
+            "m": 0,
+            "r": 38,
+            "w": 1,
+            "nb": 0,
+            "wd": 0,
+            "eco": 7.6
+          },
+          {
+            "bowler": {
+              "id": "75fb3972-0436-40ee-bf45-73b1dba7b53e",
+              "name": "Dushmantha Chameera",
+              "cricbuzz_id": "8393"
+            },
+            "o": 10,
+            "m": 0,
+            "r": 86,
+            "w": 1,
+            "nb": 0,
+            "wd": 0,
+            "eco": 8.6
+          },
+          {
+            "bowler": {
+              "id": "ba4ba8aa-3ebb-431a-83a9-a78844a68e26",
+              "name": "Wanindu Hasaranga",
+              "cricbuzz_id": "10926"
+            },
+            "o": 9,
+            "m": 0,
+            "r": 79,
+            "w": 0,
+            "nb": 0,
+            "wd": 0,
+            "eco": 8.8
+          },
+          {
+            "bowler": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "o": 6,
+            "m": 1,
+            "r": 41,
+            "w": 2,
+            "nb": 0,
+            "wd": 0,
+            "eco": 6.8
+          }
+        ],
+        "catching": [
+          {
+            "catcher": {
+              "id": "c4053b82-f43f-4504-925a-f737e917505b",
+              "name": "Pavan Rathnayake",
+              "cricbuzz_id": "15081"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "ba4ba8aa-3ebb-431a-83a9-a78844a68e26",
+              "name": "Wanindu Hasaranga",
+              "cricbuzz_id": "10926"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "883ccb1f-2108-4a3b-bf0a-4148bc3c2b49",
+              "name": "Dunith Wellalage",
+              "cricbuzz_id": "14251"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 1
+          },
+          {
+            "catcher": {
+              "id": "bbbf3b4e-dbc3-4f2a-986d-1a0227ea5a06",
+              "name": "Pathum Nissanka",
+              "cricbuzz_id": "13682"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "stumped": 0,
+            "runout": 0,
+            "catch": 0,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 1,
+            "catcher": {
+              "id": "841b1222-d086-48e7-9ff9-33246b343f25",
+              "name": "Asitha Fernando",
+              "cricbuzz_id": "10938"
+            }
+          }
+        ],
+        "extras": {},
+        "totals": {},
+        "inning": "India Inning 1"
+      },
+      {
+        "batting": [
+          {
+            "batsman": {
+              "id": "bbbf3b4e-dbc3-4f2a-986d-1a0227ea5a06",
+              "name": "Pathum Nissanka",
+              "cricbuzz_id": "13682"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "48da9a39-30d0-4b7d-9f61-44d221b653fa",
+              "name": "Gurnoor Brar",
+              "cricbuzz_id": "22141"
+            },
+            "catcher": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "dismissal-text": "c Ravindra Jadeja b Gurnoor Brar",
+            "r": 43,
+            "b": 36,
+            "4s": 4,
+            "6s": 3,
+            "sr": 119.44
+          },
+          {
+            "batsman": {
+              "id": "a8eb3336-cf8b-4f3e-bc4e-6a9032f6aed5",
+              "name": "Avishka Fernando",
+              "cricbuzz_id": "10939"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            },
+            "catcher": {
+              "id": "9ae68636-48d9-488f-8adc-e62a19815d85",
+              "name": "Ishan Kishan",
+              "cricbuzz_id": "10276"
+            },
+            "dismissal-text": "c Ishan Kishan b Mohammed Siraj",
+            "r": 23,
+            "b": 22,
+            "4s": 3,
+            "6s": 1,
+            "sr": 104.55
+          },
+          {
+            "batsman": {
+              "id": "d17bb85d-cb7c-416b-8563-613c4eb543f9",
+              "name": "Kusal Mendis",
+              "cricbuzz_id": "9494"
+            },
+            "dismissal": "lbw",
+            "bowler": {
+              "id": "48da9a39-30d0-4b7d-9f61-44d221b653fa",
+              "name": "Gurnoor Brar",
+              "cricbuzz_id": "22141"
+            },
+            "dismissal-text": "lbw b Gurnoor Brar",
+            "r": 10,
+            "b": 15,
+            "4s": 1,
+            "6s": 0,
+            "sr": 66.67
+          },
+          {
+            "batsman": {
+              "id": "c4053b82-f43f-4504-925a-f737e917505b",
+              "name": "Pavan Rathnayake",
+              "cricbuzz_id": "15081"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+              "name": "Patkuri Nitish Reddy",
+              "cricbuzz_id": "1464774"
+            },
+            "catcher": {
+              "id": "a034346c-b408-4d29-a0f0-8b12430be28e",
+              "name": "KL Rahul",
+              "cricbuzz_id": "8733"
+            },
+            "dismissal-text": "c KL Rahul b Nitish Reddy",
+            "r": 8,
+            "b": 7,
+            "4s": 1,
+            "6s": 0,
+            "sr": 114.29
+          },
+          {
+            "batsman": {
+              "id": "42820505-67d8-4de7-98ab-0d121fddcc30",
+              "name": "Janith Liyanage",
+              "cricbuzz_id": "13694"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "6602d875-cf56-46a3-866c-de80aaa006bc",
+              "name": "Jasprit Bumrah",
+              "cricbuzz_id": "9311"
+            },
+            "catcher": {
+              "id": "a034346c-b408-4d29-a0f0-8b12430be28e",
+              "name": "KL Rahul",
+              "cricbuzz_id": "8733"
+            },
+            "dismissal-text": "c KL Rahul b Jasprit Bumrah",
+            "r": 29,
+            "b": 23,
+            "4s": 3,
+            "6s": 1,
+            "sr": 126.09
+          },
+          {
+            "batsman": {
+              "id": "9f2db0cf-2b7a-4722-9134-211f612102b9",
+              "name": "Dasun Shanaka",
+              "cricbuzz_id": "8422"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "catcher": {
+              "id": "9ae68636-48d9-488f-8adc-e62a19815d85",
+              "name": "Ishan Kishan",
+              "cricbuzz_id": "10276"
+            },
+            "dismissal-text": "c Ishan Kishan b Ravindra Jadeja",
+            "r": 20,
+            "b": 28,
+            "4s": 1,
+            "6s": 1,
+            "sr": 71.43
+          },
+          {
+            "batsman": {
+              "id": "ba4ba8aa-3ebb-431a-83a9-a78844a68e26",
+              "name": "Wanindu Hasaranga",
+              "cricbuzz_id": "10926"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            },
+            "catcher": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "dismissal-text": "c Ravindra Jadeja b Mohammed Siraj",
+            "r": 58,
+            "b": 39,
+            "4s": 8,
+            "6s": 2,
+            "sr": 148.72
+          },
+          {
+            "batsman": {
+              "id": "883ccb1f-2108-4a3b-bf0a-4148bc3c2b49",
+              "name": "Dunith Wellalage",
+              "cricbuzz_id": "14251"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "6602d875-cf56-46a3-866c-de80aaa006bc",
+              "name": "Jasprit Bumrah",
+              "cricbuzz_id": "9311"
+            },
+            "catcher": {
+              "id": "a034346c-b408-4d29-a0f0-8b12430be28e",
+              "name": "KL Rahul",
+              "cricbuzz_id": "8733"
+            },
+            "dismissal-text": "c KL Rahul b Jasprit Bumrah",
+            "r": 94,
+            "b": 65,
+            "4s": 9,
+            "6s": 7,
+            "sr": 144.62
+          },
+          {
+            "batsman": {
+              "id": "75fb3972-0436-40ee-bf45-73b1dba7b53e",
+              "name": "Dushmantha Chameera",
+              "cricbuzz_id": "8393"
+            },
+            "dismissal": "hitwicket",
+            "bowler": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            },
+            "dismissal-text": "hit wkt b Mohammed Siraj",
+            "r": 0,
+            "b": 1,
+            "4s": 0,
+            "6s": 0,
+            "sr": 0
+          },
+          {
+            "batsman": {
+              "id": "841b1222-d086-48e7-9ff9-33246b343f25",
+              "name": "Asitha Fernando",
+              "cricbuzz_id": "10938"
+            },
+            "dismissal": "cb",
+            "bowler": {
+              "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+              "name": "Patkuri Nitish Reddy",
+              "cricbuzz_id": "1464774"
+            },
+            "dismissal-text": "c and b Nitish Reddy",
+            "r": 0,
+            "b": 3,
+            "4s": 0,
+            "6s": 0,
+            "sr": 0
+          },
+          {
+            "batsman": {
+              "id": "37934643-4b66-4878-83e8-06e836515b31",
+              "name": "Dilshan Madushanka",
+              "cricbuzz_id": "15067"
+            },
+            "dismissal-text": "not out",
+            "r": 0,
+            "b": 0,
+            "4s": 0,
+            "6s": 0,
+            "sr": 0
+          }
+        ],
+        "bowling": [
+          {
+            "bowler": {
+              "id": "6602d875-cf56-46a3-866c-de80aaa006bc",
+              "name": "Jasprit Bumrah",
+              "cricbuzz_id": "9311"
+            },
+            "o": 8.4,
+            "m": 0,
+            "r": 37,
+            "w": 2,
+            "nb": 0,
+            "wd": 7,
+            "eco": 4.3
+          },
+          {
+            "bowler": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            },
+            "o": 9,
+            "m": 0,
+            "r": 83,
+            "w": 3,
+            "nb": 0,
+            "wd": 1,
+            "eco": 9.2
+          },
+          {
+            "bowler": {
+              "id": "48da9a39-30d0-4b7d-9f61-44d221b653fa",
+              "name": "Gurnoor Brar",
+              "cricbuzz_id": "22141"
+            },
+            "o": 6,
+            "m": 0,
+            "r": 65,
+            "w": 2,
+            "nb": 1,
+            "wd": 1,
+            "eco": 10.8
+          },
+          {
+            "bowler": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "o": 7,
+            "m": 0,
+            "r": 44,
+            "w": 1,
+            "nb": 0,
+            "wd": 5,
+            "eco": 6.3
+          },
+          {
+            "bowler": {
+              "id": "5bf98798-b2b0-47d2-b799-5307c0fd4936",
+              "name": "Nitish Kumar Reddy",
+              "cricbuzz_id": "14701"
+            },
+            "o": 7,
+            "m": 0,
+            "r": 51,
+            "w": 2,
+            "nb": 0,
+            "wd": 1,
+            "eco": 7.3
+          },
+          {
+            "bowler": {
+              "id": "309d3ffd-3d06-460d-9427-c559a604d471",
+              "name": "Washington Sundar",
+              "cricbuzz_id": "10945"
+            },
+            "o": 2,
+            "m": 0,
+            "r": 21,
+            "w": 0,
+            "nb": 0,
+            "wd": 0,
+            "eco": 10.5
+          }
+        ],
+        "catching": [
+          {
+            "catcher": {
+              "id": "81b446e1-bfea-45a7-a15e-062b8157a323",
+              "name": "Ravindra Jadeja",
+              "cricbuzz_id": "587"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 2,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "9ae68636-48d9-488f-8adc-e62a19815d85",
+              "name": "Ishan Kishan",
+              "cricbuzz_id": "10276"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 2,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "a034346c-b408-4d29-a0f0-8b12430be28e",
+              "name": "KL Rahul",
+              "cricbuzz_id": "8733"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 3,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "stumped": 0,
+            "runout": 0,
+            "catch": 0,
+            "cb": 0,
+            "lbw": 1,
+            "bowled": 0,
+            "catcher": {
+              "id": "48da9a39-30d0-4b7d-9f61-44d221b653fa",
+              "name": "Gurnoor Brar",
+              "cricbuzz_id": "22141"
+            }
+          },
+          {
+            "stumped": 0,
+            "runout": 0,
+            "catch": 0,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0,
+            "catcher": {
+              "id": "2a8d8640-2213-4cf6-ac7e-309d8b733e96",
+              "name": "Mohammed Siraj",
+              "cricbuzz_id": "10808"
+            }
+          },
+          {
+            "stumped": 0,
+            "runout": 0,
+            "catch": 0,
+            "cb": 1,
+            "lbw": 0,
+            "bowled": 0,
+            "catcher": {
+              "id": "4e179607-cbc4-4c0d-a980-0eb6df3b4ecb",
+              "name": "Patkuri Nitish Reddy",
+              "cricbuzz_id": "1464774"
+            }
+          }
+        ],
+        "extras": {},
+        "totals": {},
+        "inning": "Sri Lanka Inning 1"
+      }
+    ],
+    "matchStarted": true,
+    "matchEnded": true
+  },
+  "status": "success",
+  "info": {
+    "hitsToday": 23,
+    "hitsUsed": 10,
+    "hitsLimit": 100,
+    "credits": 0,
+    "server": 13,
+    "queryTime": 24.4878,
+    "s": 0,
+    "cache": 0
+  }
+}

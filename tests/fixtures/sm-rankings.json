@@ -1,0 +1,893 @@
+{
+  "data": [
+    {
+      "resource": "rankings",
+      "type": "T20I",
+      "position": null,
+      "points": null,
+      "rating": null,
+      "gender": "men",
+      "updated_at": "2026-12-11T05:37:05.000000Z",
+      "team": [
+        {
+          "resource": "teams",
+          "id": 38,
+          "name": "England",
+          "code": "ENG",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/6/38.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 1,
+          "updated_at": "2019-01-29T11:07:04.000000Z",
+          "ranking": {
+            "position": 1,
+            "matches": 46,
+            "points": 12369,
+            "rating": 269
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 10,
+          "name": "India",
+          "code": "IND",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/10/10.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 2,
+          "updated_at": "2018-11-29T11:47:20.000000Z",
+          "ranking": {
+            "position": 2,
+            "matches": 76,
+            "points": 20268,
+            "rating": 267
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 36,
+          "name": "Australia",
+          "code": "AUS",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/4/36.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 3,
+          "updated_at": "2018-11-29T11:47:20.000000Z",
+          "ranking": {
+            "position": 3,
+            "matches": 43,
+            "points": 11161,
+            "rating": 260
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 42,
+          "name": "New Zealand",
+          "code": "NZ",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/10/42.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 4,
+          "updated_at": "2025-10-01T10:39:53.000000Z",
+          "ranking": {
+            "position": 4,
+            "matches": 55,
+            "points": 13638,
+            "rating": 248
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 40,
+          "name": "South Africa",
+          "code": "SA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/8/40.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 5,
+          "updated_at": "2023-12-28T11:53:14.000000Z",
+          "ranking": {
+            "position": 5,
+            "matches": 54,
+            "points": 13153,
+            "rating": 244
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 1,
+          "name": "Pakistan",
+          "code": "PAK",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/1/1.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 6,
+          "updated_at": "2018-11-29T11:47:20.000000Z",
+          "ranking": {
+            "position": 6,
+            "matches": 62,
+            "points": 14883,
+            "rating": 240
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 43,
+          "name": "West Indies",
+          "code": "WI",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/11/43.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 7,
+          "updated_at": "2018-11-29T11:47:20.000000Z",
+          "ranking": {
+            "position": 7,
+            "matches": 60,
+            "points": 14155,
+            "rating": 236
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 37,
+          "name": "Bangladesh",
+          "code": "BAN",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/5/37.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 8,
+          "updated_at": "2025-10-01T10:38:24.000000Z",
+          "ranking": {
+            "position": 8,
+            "matches": 56,
+            "points": 12413,
+            "rating": 222
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 39,
+          "name": "Sri Lanka",
+          "code": "SL",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/7/39.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 9,
+          "updated_at": "2024-10-23T13:45:53.000000Z",
+          "ranking": {
+            "position": 9,
+            "matches": 52,
+            "points": 11489,
+            "rating": 221
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 46,
+          "name": "Afghanistan",
+          "code": "AFG",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/14/46.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 10,
+          "updated_at": "2019-02-19T06:30:02.000000Z",
+          "ranking": {
+            "position": 10,
+            "matches": 44,
+            "points": 9679,
+            "rating": 220
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 100,
+          "name": "Ireland",
+          "code": "IRE",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/4/100.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 11,
+          "updated_at": "2019-02-08T11:22:03.000000Z",
+          "ranking": {
+            "position": 11,
+            "matches": 29,
+            "points": 5942,
+            "rating": 205
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 41,
+          "name": "Zimbabwe",
+          "code": "ZIM",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/9/41.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 12,
+          "updated_at": "2019-06-17T14:45:03.000000Z",
+          "ranking": {
+            "position": 12,
+            "matches": 62,
+            "points": 12417,
+            "rating": 200
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 272,
+          "name": "USA",
+          "code": "USA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/16/272.png",
+          "country_id": 14566636,
+          "national_team": false,
+          "position": 13,
+          "updated_at": "2019-01-26T11:48:13.000000Z",
+          "ranking": {
+            "position": 13,
+            "matches": 20,
+            "points": 3650,
+            "rating": 183
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 152,
+          "name": "Nepal",
+          "code": "NPL",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/24/152.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 14,
+          "updated_at": "2020-02-08T15:54:07.000000Z",
+          "ranking": {
+            "position": 14,
+            "matches": 44,
+            "points": 7968,
+            "rating": 181
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 146,
+          "name": "Netherlands",
+          "code": "NLD",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/18/146.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 15,
+          "updated_at": "2019-02-13T16:25:02.000000Z",
+          "ranking": {
+            "position": 15,
+            "matches": 24,
+            "points": 4311,
+            "rating": 180
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 293,
+          "name": "Namibia",
+          "code": "NAM",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/5/293.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 16,
+          "updated_at": "2025-09-24T12:04:40.000000Z",
+          "ranking": {
+            "position": 16,
+            "matches": 41,
+            "points": 7358,
+            "rating": 179
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 44,
+          "name": "Scotland",
+          "code": "SCO",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/12/44.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 17,
+          "updated_at": "2019-02-13T16:25:03.000000Z",
+          "ranking": {
+            "position": 17,
+            "matches": 23,
+            "points": 4116,
+            "rating": 179
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 45,
+          "name": "United Arab Emirates",
+          "code": "UAE",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/13/45.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 18,
+          "updated_at": "2019-10-28T18:35:02.000000Z",
+          "ranking": {
+            "position": 18,
+            "matches": 57,
+            "points": 9961,
+            "rating": 175
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 155,
+          "name": "Oman",
+          "code": "OMN",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/27/155.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 19,
+          "updated_at": "2019-02-08T11:22:03.000000Z",
+          "ranking": {
+            "position": 19,
+            "matches": 44,
+            "points": 6698,
+            "rating": 152
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 140,
+          "name": "Canada",
+          "code": "CAN",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/12/140.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 20,
+          "updated_at": "2019-11-05T09:22:02.000000Z",
+          "ranking": {
+            "position": 20,
+            "matches": 26,
+            "points": 3864,
+            "rating": 149
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 678,
+          "name": "Uganda",
+          "code": "UGA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/6/678.png",
+          "country_id": 4125,
+          "national_team": true,
+          "position": 21,
+          "updated_at": "2025-09-24T12:12:04.000000Z",
+          "ranking": {
+            "position": 21,
+            "matches": 52,
+            "points": 7331,
+            "rating": 141
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 296,
+          "name": "Papua New Guinea",
+          "code": "PNG",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/8/296.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 22,
+          "updated_at": "2025-09-24T12:05:54.000000Z",
+          "ranking": {
+            "position": 22,
+            "matches": 20,
+            "points": 2743,
+            "rating": 137
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 329,
+          "name": "Italy",
+          "code": "ITA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/9/329.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 23,
+          "updated_at": "2024-05-30T15:34:54.000000Z",
+          "ranking": {
+            "position": 23,
+            "matches": 15,
+            "points": 1988,
+            "rating": 133
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 115,
+          "name": "Hong Kong",
+          "code": "HK",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/19/115.png",
+          "country_id": 64306,
+          "national_team": true,
+          "position": 24,
+          "updated_at": "2019-10-30T06:40:02.000000Z",
+          "ranking": {
+            "position": 24,
+            "matches": 55,
+            "points": 7154,
+            "rating": 130
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 402,
+          "name": "Malaysia",
+          "code": "ML",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/18/402.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 25,
+          "updated_at": "2025-10-02T08:06:23.000000Z",
+          "ranking": {
+            "position": 25,
+            "matches": 59,
+            "points": 7409,
+            "rating": 126
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 420,
+          "name": "Kuwait",
+          "code": "KWT",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/4/420.png",
+          "country_id": 21462,
+          "national_team": true,
+          "position": 26,
+          "updated_at": "2019-07-05T21:58:31.000000Z",
+          "ranking": {
+            "position": 26,
+            "matches": 35,
+            "points": 4360,
+            "rating": 125
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 305,
+          "name": "Spain",
+          "code": "ESP",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/17/305.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 27,
+          "updated_at": "2025-09-24T11:35:11.000000Z",
+          "ranking": {
+            "position": 27,
+            "matches": 16,
+            "points": 1961,
+            "rating": 123
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 423,
+          "name": "Qatar",
+          "code": "QAT",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/7/423.png",
+          "country_id": 74505,
+          "national_team": true,
+          "position": 28,
+          "updated_at": "2020-02-12T09:44:02.000000Z",
+          "ranking": {
+            "position": 28,
+            "matches": 41,
+            "points": 4925,
+            "rating": 120
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 2057,
+          "name": "Bahrain",
+          "code": "BHR",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/9/2057.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 29,
+          "updated_at": "2025-09-24T11:44:02.000000Z",
+          "ranking": {
+            "position": 29,
+            "matches": 74,
+            "points": 8777,
+            "rating": 119
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 396,
+          "name": "Jersey",
+          "code": "JEY",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/12/396.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 30,
+          "updated_at": "2025-09-24T11:58:14.000000Z",
+          "ranking": {
+            "position": 30,
+            "matches": 21,
+            "points": 2484,
+            "rating": 118
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 426,
+          "name": "Saudi Arabia",
+          "code": "KSA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/10/426.png",
+          "country_id": 99474,
+          "national_team": true,
+          "position": 31,
+          "updated_at": "2025-09-24T12:08:17.000000Z",
+          "ranking": {
+            "position": 31,
+            "matches": 31,
+            "points": 3551,
+            "rating": 115
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 149,
+          "name": "Bermuda",
+          "code": "BMU",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/21/149.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 32,
+          "updated_at": "2019-08-23T18:30:20.000000Z",
+          "ranking": {
+            "position": 32,
+            "matches": 24,
+            "points": 2713,
+            "rating": 113
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 143,
+          "name": "Kenya",
+          "code": "KEN",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/15/143.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 33,
+          "updated_at": "2018-11-13T21:14:56.000000Z",
+          "ranking": {
+            "position": 33,
+            "matches": 50,
+            "points": 5434,
+            "rating": 109
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 2255,
+          "name": "Tanzania",
+          "code": "TZA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/15/2255.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 34,
+          "updated_at": "2025-09-24T12:11:14.000000Z",
+          "ranking": {
+            "position": 34,
+            "matches": 30,
+            "points": 2967,
+            "rating": 99
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 558,
+          "name": "Portugal",
+          "code": "POR",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/14/558.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 35,
+          "updated_at": "2026-02-17T09:13:38.000000Z",
+          "ranking": {
+            "position": 35,
+            "matches": 28,
+            "points": 2525,
+            "rating": 90
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 399,
+          "name": "Guernsey",
+          "code": "GGY",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/15/399.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 36,
+          "updated_at": "2025-09-24T11:53:49.000000Z",
+          "ranking": {
+            "position": 36,
+            "matches": 24,
+            "points": 2028,
+            "rating": 85
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 414,
+          "name": "Denmark",
+          "code": "DNK",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/30/414.png",
+          "country_id": 320,
+          "national_team": true,
+          "position": 37,
+          "updated_at": "2025-09-24T11:51:12.000000Z",
+          "ranking": {
+            "position": 37,
+            "matches": 20,
+            "points": 1682,
+            "rating": 84
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 326,
+          "name": "Germany",
+          "code": "DEU",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/6/326.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 38,
+          "updated_at": "2021-06-21T13:12:45.000000Z",
+          "ranking": {
+            "position": 38,
+            "matches": 30,
+            "points": 2488,
+            "rating": 83
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 480,
+          "name": "Cayman Islands",
+          "code": "CYM",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/0/480.png",
+          "country_id": 99474,
+          "national_team": true,
+          "position": 39,
+          "updated_at": "2025-09-24T11:50:10.000000Z",
+          "ranking": {
+            "position": 39,
+            "matches": 28,
+            "points": 2295,
+            "rating": 82
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 537,
+          "name": "Nigeria",
+          "code": "NGA",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/25/537.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 40,
+          "updated_at": "2019-09-04T17:36:49.000000Z",
+          "ranking": {
+            "position": 40,
+            "matches": 52,
+            "points": 4187,
+            "rating": 81
+          }
+        }
+      ]
+    },
+    {
+      "resource": "rankings",
+      "type": "T20I",
+      "position": null,
+      "points": null,
+      "rating": null,
+      "gender": "women",
+      "updated_at": "2026-12-11T05:40:32.000000Z",
+      "team": [
+        {
+          "resource": "teams",
+          "id": 77,
+          "name": "Australia W",
+          "code": "AUS-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/13/77.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 1,
+          "updated_at": "2025-03-18T13:38:50.000000Z",
+          "ranking": {
+            "position": 1,
+            "matches": 30,
+            "points": 8753,
+            "rating": 292
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 72,
+          "name": "England W",
+          "code": "ENG-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/8/72.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 2,
+          "updated_at": "2025-03-18T13:39:33.000000Z",
+          "ranking": {
+            "position": 2,
+            "matches": 38,
+            "points": 10504,
+            "rating": 276
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 78,
+          "name": "India W",
+          "code": "IND-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/14/78.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 3,
+          "updated_at": "2025-03-18T13:39:01.000000Z",
+          "ranking": {
+            "position": 3,
+            "matches": 52,
+            "points": 13779,
+            "rating": 265
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 79,
+          "name": "New Zealand W",
+          "code": "NZ-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/15/79.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 4,
+          "updated_at": "2025-03-18T13:38:55.000000Z",
+          "ranking": {
+            "position": 4,
+            "matches": 35,
+            "points": 8702,
+            "rating": 249
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 73,
+          "name": "South Africa W",
+          "code": "SA-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/9/73.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 5,
+          "updated_at": "2025-03-18T13:39:27.000000Z",
+          "ranking": {
+            "position": 5,
+            "matches": 43,
+            "points": 10588,
+            "rating": 246
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 74,
+          "name": "Sri Lanka W",
+          "code": "SL-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/10/74.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 6,
+          "updated_at": "2025-03-18T13:40:02.000000Z",
+          "ranking": {
+            "position": 6,
+            "matches": 53,
+            "points": 12711,
+            "rating": 240
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 75,
+          "name": "West Indies W",
+          "code": "WI-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/11/75.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 7,
+          "updated_at": "2025-03-18T13:39:19.000000Z",
+          "ranking": {
+            "position": 7,
+            "matches": 38,
+            "points": 8990,
+            "rating": 237
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 80,
+          "name": "Pakistan W",
+          "code": "PAK-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/16/80.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 8,
+          "updated_at": "2025-03-18T13:39:07.000000Z",
+          "ranking": {
+            "position": 8,
+            "matches": 50,
+            "points": 10523,
+            "rating": 210
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 81,
+          "name": "Ireland W",
+          "code": "IRE-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/17/81.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 9,
+          "updated_at": "2025-03-18T13:46:17.000000Z",
+          "ranking": {
+            "position": 9,
+            "matches": 50,
+            "points": 10129,
+            "rating": 203
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 76,
+          "name": "Bangladesh W",
+          "code": "BAN-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/12/76.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 10,
+          "updated_at": "2025-03-18T13:39:39.000000Z",
+          "ranking": {
+            "position": 10,
+            "matches": 48,
+            "points": 9225,
+            "rating": 192
+          }
+        },
+        {
+          "resource": "teams",
+          "id": 1410,
+          "name": "Scotland W",
+          "code": "SCO-W",
+          "image_path": "https://cdn.sportmonks.com/images/cricket/teams/2/1410.png",
+          "country_id": 190324,
+          "national_team": true,
+          "position": 11,
+          "updated_at": "2025-09-24T12:08:59.000000Z",
+          "ranking": {
+            "position": 11,
+            "matches": 45,
+            "points": 7594,
+            "rating": 169
+          }
+        }
+      ]
+    }
+  ]
+}
