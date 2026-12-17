@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from 'next'
 import { Inter, JetBrains_Mono, Manrope, Source_Serif_4, Unbounded } from 'next/font/google'
 import { BottomNav } from '@/components/shell/BottomNav'
+import { Providers } from '@/components/shell/Providers'
 import { StyleButton } from '@/components/shell/StyleButton'
 import { StyleSweep } from '@/components/shell/StyleSweep'
 import { Toaster } from '@/components/shell/Toaster'
@@ -56,7 +57,7 @@ export default function RootLayout({ children, header }: LayoutProps<'/'>) {
           </div>
         </header>
         <div id="content" style={{ paddingBottom: 'var(--nav-space)' }}>
-          {children}
+          <Providers>{children}</Providers>
         </div>
         <BottomNav />
         <StyleSweep />

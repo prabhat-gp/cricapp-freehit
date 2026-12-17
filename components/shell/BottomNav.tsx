@@ -1,12 +1,25 @@
 'use client'
 
 import Link from 'next/link'
+import { Suspense } from 'react'
 import { usePathname } from 'next/navigation'
 import { NAV } from './nav'
 
 /** Phones and tablets. Attached bar in Floodlights/Classic, floating pill in Pulse. */
+/** Rendered without an active item in the pre-built shell; the live one swaps in instantly. */
 export function BottomNav() {
-  const path = usePathname()
+  return (
+    <Suspense fallback={<BottomNavView path="" />}>
+      <BottomNavLive />
+    </Suspense>
+  )
+}
+
+function BottomNavLive() {
+  return <BottomNavView path={usePathname()} />
+}
+
+function BottomNavView({ path }: { path: string }) {
   return (
     <nav aria-label="Main" className="bnav lg:hidden">
       <ul className="bnav-list">

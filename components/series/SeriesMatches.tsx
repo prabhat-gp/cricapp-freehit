@@ -13,6 +13,9 @@ export function SeriesMatches({ s }: { s: Series }) {
               <span className="flex items-center gap-2 text-[15px] font-semibold">
                 {m.state === 'live' && <span className="live-dot" />}
                 {m.title}
+                <span className="text-xs font-normal text-mu">
+                  · <LocalTime iso={m.startsAt} mode="day-time" />
+                </span>
               </span>
               <span className="block truncate text-xs text-mu">
                 {m.state === 'complete' ? (

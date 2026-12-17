@@ -3,13 +3,19 @@
 import { useState } from 'react'
 import type { ScorecardInnings } from '@/lib/model'
 import { economy, oversFromBalls, scoreText, strikeRate } from '@/lib/format'
-import { team } from '@/lib/teams'
+import { teamNameOf } from '@/lib/teams'
 
 const th =
   'px-2 py-2 text-right font-tag text-[11px] font-semibold tracking-wider text-mu uppercase whitespace-nowrap'
 const td = 'num px-1 sm:px-2 py-2.5 text-right text-sm whitespace-nowrap'
 
-export function Scorecard({ innings }: { innings: ScorecardInnings[] }) {
+export function Scorecard({
+  innings,
+  names,
+}: {
+  innings: ScorecardInnings[]
+  names?: Record<string, string>
+}) {
   const [i, setI] = useState(innings.length - 1)
   const inn = innings[i]
   return (
@@ -29,7 +35,7 @@ export function Scorecard({ innings }: { innings: ScorecardInnings[] }) {
               onClick={() => setI(k)}
               className="chip tap"
             >
-              {team(x.team).name} <span className="num">{scoreText(x)}</span>
+              {teamNameOf(names, x.team)} <span className="num">{scoreText(x)}</span>
             </button>
           ))}
         </div>
@@ -37,7 +43,7 @@ export function Scorecard({ innings }: { innings: ScorecardInnings[] }) {
 
       <section className="card overflow-hidden">
         <h2 className="flex items-baseline justify-between border-b border-ln px-4 py-3">
-          <span className="text-[15px]">{team(inn.team).name} innings</span>
+          <span className="text-[15px]">{teamNameOf(names, inn.team)} innings</span>
           <span className="num text-[15px]">
             {scoreText(inn)} <span className="text-xs font-normal text-mu">({inn.overs} ov)</span>
           </span>
@@ -89,7 +95,8 @@ export function Scorecard({ innings }: { innings: ScorecardInnings[] }) {
                   scope="row"
                   className="py-2.5 pl-3 text-left text-sm font-normal text-mu sm:pl-4"
                 >
-                  Extras <span className="text-xs">({inn.extras.detail})</span>
+                  Extras{' '}
+                  {inn.extras.detail && <span className="text-xs">({inn.extras.detail})</span>}
                 </th>
                 <td className={`${td} font-bold`}>{inn.extras.total}</td>
                 <td colSpan={4} />

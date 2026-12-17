@@ -22,3 +22,12 @@ export function strikeRate(runs: number, balls: number): string {
 export function scoreText(i: Innings): string {
   return `${i.runs}${i.wickets < 10 ? `/${i.wickets}` : ''}${i.declared ? 'd' : ''}`
 }
+
+/** "England tour of South Africa, 2026-27" and "England tour of South Africa" are the same series. */
+export const seriesKey = (name: string) =>
+  name
+    .toLowerCase()
+    .replace(/,?\s*(odi|t20i|test) series$/, '')
+    .replace(/,?\s*\d{4}(-\d{2,4})?$/, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '')

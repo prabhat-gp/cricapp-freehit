@@ -1,12 +1,20 @@
+import { Suspense } from 'react'
 import { HomeFeed } from '@/components/cards/HomeFeed'
+import { HomeSkeleton } from '@/components/ui/Skeleton'
 import { getHome } from '@/lib/data'
 
-export default async function Home() {
-  const { live, upcoming, results } = await getHome()
+async function HomeData() {
+  const initial = await getHome()
+  return <HomeFeed initial={initial} />
+}
+
+export default function Home() {
   return (
     <main className="wrap pt-4 lg:pt-8">
       <h1 className="sr-only">Live cricket scores</h1>
-      <HomeFeed live={live} upcoming={upcoming} results={results} />
+      <Suspense fallback={<HomeSkeleton />}>
+        <HomeData />
+      </Suspense>
     </main>
   )
 }

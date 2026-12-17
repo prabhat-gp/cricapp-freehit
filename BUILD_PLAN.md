@@ -257,6 +257,12 @@ Only two providers: **CricketData.org** and **Sportmonks**. No scraping, no othe
 - **CricketData.org:** free 100 calls/day (development). Paid: $5.99/mo (2,000/day), **$12.99/mo (10,000/day, recommended for launch)**, $29.99/mo (100,000/day), $64.99/mo (unlimited).
 - **Sportmonks:** free plan (T20Is + Big Bash + South Africa's domestic T20, 180 calls/hour per endpoint). Major ~€29/mo, World ~€69–75/mo (2,000 calls/hour per endpoint, ball-by-ball). Check which Test and ODI series each plan covers before upgrading.
 
+### Measured on the free plans (Dec 2026)
+- **CricketData free:** `cricScore` = 1 hit and returns every match worldwide (≈260 rows, incl. women's, A-team and domestic, which we filter out). `match_scorecard` = **10 hits**. `series_info` ≈ 1–2 hits. **Ball-by-ball (`match_bbb`) is not on the free plan.** The scorecard has no fall of wickets, no extras breakdown and no current bowler. `matchType` is sometimes empty or wrong (50-over World Cup Qualifier matches tagged `t20`), so the format is inferred from overs bowled.
+- **Sportmonks free:** T20Is with full ball-by-ball, line-ups, extras, fall of wickets, toss and umpires. Rate limit is per endpoint per hour, so it is comfortable.
+- **What users see today:** T20Is get the full experience (this over, batters, bowler, run chart, commentary). Tests and ODIs from CricketData get the score, status, scorecard and XI, with no ball-by-ball, and the score refreshes about every 30 min on the free plan. **For launch:** CricketData $12.99 (10,000/day) gives ~30 s Test/ODI scores and frequent scorecards, but still no commentary unless its plan includes ball-by-ball. Sportmonks Major/World adds Test/ODI ball-by-ball (check coverage first).
+- **Free-plan budget rules in code:** list refresh every 30 min (48 hits/day); scorecards may only spend while usage is under 60% of the daily cap; the last good copy is served when the cap is reached. Set `CRICKETDATA_PLAN=paid` to tighten intervals.
+
 ### Adapter rules
 - Only `lib/providers/*` knows provider formats. Everything else uses `lib/model.ts`.
 - Choose the provider by format, then fall back on errors, timeouts (2 s) or an exhausted quota.
@@ -425,10 +431,14 @@ Player pages · ICC rankings page · search results · push alerts for followed 
 |---|---|
 | 0 · Foundations | Code done (PR #1). Waiting on Vercel import + Upstash + API keys |
 | 1 · Design system and shell | Done with sample data. Passes the device matrix: 12 widths (320–2560) × 10 pages × 3 styles, no overflow, no console errors |
+| 2 · Data layer | Done. CricketData + Sportmonks connectors, merged list (T20Is from Sportmonks, duplicates dropped), memory → Redis cache with one-refresher lock and serve-last-copy on failure, call budgets, `/api/home` and `/api/match/[id]`. 17 tests run on saved real responses (`tests/fixtures`, recorded with `scripts/record.mjs`; no API calls in tests). `DATA_SOURCE=mock` runs the site on sample data |
+| 3 · Home + Live (real data) | Done. Pages pre-render their shell and stream data in; the home feed and match centre poll while the tab is visible (live match every 10 s, home every 15 s) and keep the last data on screen while refreshing, so no spinners. "Updated Ns ago" label; estimated win probability for limited-overs chases |
+| 4 · Scorecard, Commentary, Info | Done. All tabs share one live copy of the match, so switching tabs needs no new request. Clear messages where the provider has no data (e.g. no commentary for CricketData matches). Device matrix passed again: 360 page views, no overflow, no console errors |
 
 Decided during Stage 1: on laptops/desktops (≥ 1024 px) navigation sits in the top bar (Pulse keeps its pill shape there); the bottom bar is for phones and tablets.
 
 ## 16. Open decisions
 - Final name (FreeHit is the working name).
 - Whether to pay for Sportmonks (~€29) at launch for ~3 s T20 updates, or start on its free plan.
+- Test/ODI commentary needs a paid plan (CricketData ball-by-ball or Sportmonks Major/World). Decide before launch.
 - Exact Test/ODI coverage of Sportmonks Major vs World (check before any upgrade).

@@ -6,7 +6,10 @@ import { toggleIn, updatePrefs, usePrefs } from '@/hooks/usePrefs'
 import { showToast } from '@/lib/toast'
 import { BellIcon } from '@/components/ui/Icons'
 import { LocalTime } from '@/components/ui/LocalTime'
-import { TeamMark, TeamName } from '@/components/ui/TeamMark'
+import { TeamMark } from '@/components/ui/TeamMark'
+import { TEAMS, teamNameOf } from '@/lib/teams'
+
+const shortName = (m: MatchSummary, c: string) => TEAMS[c]?.short ?? teamNameOf(m.names, c)
 
 export function UpcomingRow({ m }: { m: MatchSummary }) {
   const on = usePrefs().reminders.includes(m.id)
@@ -19,7 +22,7 @@ export function UpcomingRow({ m }: { m: MatchSummary }) {
         </span>
         <span className="min-w-0">
           <span className="block truncate text-[15px] font-semibold">
-            <TeamName code={m.teams[0]} short /> v <TeamName code={m.teams[1]} short />
+            {shortName(m, m.teams[0])} v {shortName(m, m.teams[1])}
           </span>
           <span className="block truncate text-xs text-mu">
             {m.title} · <LocalTime iso={m.startsAt} />

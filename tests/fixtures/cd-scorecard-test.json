@@ -1,0 +1,301 @@
+{
+  "data": {
+    "id": "180e1d99-7962-4254-87be-4388b6fe7a05",
+    "name": "Australia vs New Zealand, 2nd Test, New Zealand tour of Australia, 2026-27",
+    "matchType": "test",
+    "status": "Day 1: Stumps - New Zealand opt to bat",
+    "venue": "Adelaide Oval, Adelaide",
+    "date": "2026-12-17",
+    "dateTimeGMT": "2026-12-17T00:30:00",
+    "teams": ["Australia", "New Zealand"],
+    "teamInfo": [
+      {
+        "name": "Australia",
+        "shortname": "AUS",
+        "img": "https://g.cricapi.com/iapi/6-637877070670541994.webp?w=48"
+      },
+      {
+        "name": "New Zealand",
+        "shortname": "NZ",
+        "img": "https://g.cricapi.com/iapi/57-637877076980737903.webp?w=48"
+      }
+    ],
+    "score": [
+      {
+        "r": 240,
+        "w": 4,
+        "o": 86,
+        "inning": "new zealand Inning 1"
+      }
+    ],
+    "tossWinner": "new zealand",
+    "tossChoice": "bat",
+    "series_id": "5bb37247-d995-429a-b269-3a5f8517c4f2",
+    "scorecard": [
+      {
+        "batting": [
+          {
+            "batsman": {
+              "id": "05811a99-09ae-451e-8aa5-ec8cf0fa1aab",
+              "name": "Tom Latham",
+              "cricbuzz_id": "8216"
+            },
+            "dismissal": "lbw",
+            "bowler": {
+              "id": "bceb7084-1dda-4d76-b691-43c5a29d39a7",
+              "name": "Mitchell Starc",
+              "cricbuzz_id": "7710"
+            },
+            "dismissal-text": "lbw b Mitchell Starc",
+            "r": 82,
+            "b": 183,
+            "4s": 11,
+            "6s": 0,
+            "sr": 44.81
+          },
+          {
+            "batsman": {
+              "id": "eac0032b-055a-497b-9d4e-f54008414515",
+              "name": "Devon Conway",
+              "cricbuzz_id": "9838"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "ec5a0597-7e20-4a30-898c-bdfbf262b3b5",
+              "name": "Scott Boland",
+              "cricbuzz_id": "8631"
+            },
+            "catcher": {
+              "id": "7a5dc10f-09d7-40f2-b412-f042fff54e89",
+              "name": "Alex Carey",
+              "cricbuzz_id": "9200"
+            },
+            "dismissal-text": "c Alex Carey b Scott Boland",
+            "r": 61,
+            "b": 128,
+            "4s": 6,
+            "6s": 0,
+            "sr": 47.66
+          },
+          {
+            "batsman": {
+              "id": "ba49b04b-d9f0-4299-88fc-61e6ab3e13b7",
+              "name": "Henry Nicholls",
+              "cricbuzz_id": "10694"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "bceb7084-1dda-4d76-b691-43c5a29d39a7",
+              "name": "Mitchell Starc",
+              "cricbuzz_id": "7710"
+            },
+            "catcher": {
+              "id": "7a5dc10f-09d7-40f2-b412-f042fff54e89",
+              "name": "Alex Carey",
+              "cricbuzz_id": "9200"
+            },
+            "dismissal-text": "c Alex Carey b Mitchell Starc",
+            "r": 12,
+            "b": 25,
+            "4s": 2,
+            "6s": 0,
+            "sr": 48
+          },
+          {
+            "batsman": {
+              "id": "e6d28951-8524-43ca-95cf-9e73ae68bc12",
+              "name": "Rachin Ravindra",
+              "cricbuzz_id": "11177"
+            },
+            "dismissal": "catch",
+            "bowler": {
+              "id": "c88fc781-1895-4861-ad33-0be97d93101c",
+              "name": "Mitchell Swepson",
+              "cricbuzz_id": "10626"
+            },
+            "catcher": {
+              "id": "3acc9f3b-5648-460c-acc4-a4e7817ced3a",
+              "name": "Jack Clayton",
+              "cricbuzz_id": "23351"
+            },
+            "dismissal-text": "c Jack Clayton b Mitchell Swepson",
+            "r": 49,
+            "b": 63,
+            "4s": 5,
+            "6s": 1,
+            "sr": 77.78
+          },
+          {
+            "batsman": {
+              "id": "caac6533-bf0c-425d-9f5c-26a137ec39d9",
+              "name": "Daryl Keith Mitchell",
+              "cricbuzz_id": "6687"
+            },
+            "dismissal-text": "batting",
+            "r": 24,
+            "b": 92,
+            "4s": 2,
+            "6s": 0,
+            "sr": 26.09
+          },
+          {
+            "batsman": {
+              "id": "2f3051c1-7d08-4a47-bce6-944ee591c084",
+              "name": "Tom Blundell",
+              "cricbuzz_id": "10717"
+            },
+            "dismissal-text": "batting",
+            "r": 2,
+            "b": 26,
+            "4s": 0,
+            "6s": 0,
+            "sr": 7.69
+          }
+        ],
+        "bowling": [
+          {
+            "bowler": {
+              "id": "bceb7084-1dda-4d76-b691-43c5a29d39a7",
+              "name": "Mitchell Starc",
+              "cricbuzz_id": "7710"
+            },
+            "o": 18,
+            "m": 6,
+            "r": 46,
+            "w": 2,
+            "nb": 0,
+            "wd": 1,
+            "eco": 2.6
+          },
+          {
+            "bowler": {
+              "id": "ec5a0597-7e20-4a30-898c-bdfbf262b3b5",
+              "name": "Scott Boland",
+              "cricbuzz_id": "8631"
+            },
+            "o": 16,
+            "m": 5,
+            "r": 30,
+            "w": 1,
+            "nb": 0,
+            "wd": 0,
+            "eco": 1.9
+          },
+          {
+            "bowler": {
+              "id": "c16847d5-6ab3-4e3b-9190-3c6bc6ffed1d",
+              "name": "Michael Neser",
+              "cricbuzz_id": "8130"
+            },
+            "o": 15,
+            "m": 5,
+            "r": 40,
+            "w": 0,
+            "nb": 0,
+            "wd": 0,
+            "eco": 2.7
+          },
+          {
+            "bowler": {
+              "id": "c88fc781-1895-4861-ad33-0be97d93101c",
+              "name": "Mitchell Swepson",
+              "cricbuzz_id": "10626"
+            },
+            "o": 18,
+            "m": 3,
+            "r": 61,
+            "w": 1,
+            "nb": 0,
+            "wd": 0,
+            "eco": 3.4
+          },
+          {
+            "bowler": {
+              "id": "abe58090-e933-4888-8538-64f4611ee259",
+              "name": "Cameron Green",
+              "cricbuzz_id": "12225"
+            },
+            "o": 11,
+            "m": 1,
+            "r": 31,
+            "w": 0,
+            "nb": 1,
+            "wd": 0,
+            "eco": 2.8
+          },
+          {
+            "bowler": {
+              "id": "884c5915-5e62-4cef-9b78-2c18261c051c",
+              "name": "Matt Renshaw",
+              "cricbuzz_id": "10055"
+            },
+            "o": 8,
+            "m": 1,
+            "r": 24,
+            "w": 0,
+            "nb": 0,
+            "wd": 0,
+            "eco": 3
+          }
+        ],
+        "catching": [
+          {
+            "catcher": {
+              "id": "7a5dc10f-09d7-40f2-b412-f042fff54e89",
+              "name": "Alex Carey",
+              "cricbuzz_id": "9200"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 2,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "catcher": {
+              "id": "3acc9f3b-5648-460c-acc4-a4e7817ced3a",
+              "name": "Jack Clayton",
+              "cricbuzz_id": "23351"
+            },
+            "stumped": 0,
+            "runout": 0,
+            "catch": 1,
+            "cb": 0,
+            "lbw": 0,
+            "bowled": 0
+          },
+          {
+            "stumped": 0,
+            "runout": 0,
+            "catch": 0,
+            "cb": 0,
+            "lbw": 1,
+            "bowled": 0,
+            "catcher": {
+              "id": "bceb7084-1dda-4d76-b691-43c5a29d39a7",
+              "name": "Mitchell Starc",
+              "cricbuzz_id": "7710"
+            }
+          }
+        ],
+        "extras": {},
+        "totals": {},
+        "inning": "new zealand Inning 1"
+      }
+    ],
+    "matchStarted": true,
+    "matchEnded": false
+  },
+  "status": "success",
+  "info": {
+    "hitsToday": 13,
+    "hitsUsed": 10,
+    "hitsLimit": 100,
+    "credits": 0,
+    "server": 11,
+    "queryTime": 16.2455,
+    "s": 0,
+    "cache": 0
+  }
+}

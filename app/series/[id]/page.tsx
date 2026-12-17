@@ -1,25 +1,20 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
+import { Suspense } from 'react'
 import { SeriesMatches } from '@/components/series/SeriesMatches'
 import { SeriesProgress } from '@/components/series/SeriesProgress'
+import { ListSkeleton } from '@/components/ui/Skeleton'
 import { TeamMark } from '@/components/ui/TeamMark'
-import { getSeries, getSeriesList } from '@/lib/data'
+import { getSeries } from '@/lib/data'
 import { FORMAT_LABEL } from '@/lib/format'
 
-export async function generateStaticParams() {
-  return (await getSeriesList()).map((s) => ({ id: s.id }))
-}
+export const metadata: Metadata = { title: 'Series' }
 
-export async function generateMetadata({ params }: PageProps<'/series/[id]'>): Promise<Metadata> {
-  const s = await getSeries((await params).id)
-  return { title: s?.name ?? 'Series' }
-}
-
-export default async function SeriesDetail({ params }: PageProps<'/series/[id]'>) {
+async function SeriesDetail({ params }: { params: Promise<{ id: string }> }) {
   const s = await getSeries((await params).id)
   if (!s) notFound()
   return (
-    <main className="wrap max-w-[960px] pt-4 lg:pt-8">
+    <>
       <div className="mb-5 flex items-center gap-3">
         <span className="flex -space-x-2 classic:space-x-1">
           <TeamMark code={s.teams[0]} size={40} />
@@ -28,7 +23,8 @@ export default async function SeriesDetail({ params }: PageProps<'/series/[id]'>
         <div className="min-w-0">
           <h1 className="text-xl leading-tight lg:text-3xl">{s.name}</h1>
           <p className="text-sm text-mu">
-            {FORMAT_LABEL[s.format]} series · {s.matches.length} matches
+            {FORMAT_LABEL[s.format]} · {s.matches.length}{' '}
+            {s.matches.length === 1 ? 'match' : 'matches'}
           </p>
         </div>
       </div>
@@ -39,6 +35,16 @@ export default async function SeriesDetail({ params }: PageProps<'/series/[id]'>
           <SeriesMatches s={s} />
         </div>
       </section>
+    </>
+  )
+}
+
+export default function Page({ params }: PageProps<'/series/[id]'>) {
+  return (
+    <main className="wrap max-w-[960px] pt-4 lg:pt-8">
+      <Suspense fallback={<ListSkeleton />}>
+        <SeriesDetail params={params} />
+      </Suspense>
     </main>
   )
 }

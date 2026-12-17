@@ -1,6 +1,7 @@
 import type { MatchSummary } from '@/lib/model'
 import { scoreText } from '@/lib/format'
-import { TeamMark, TeamName } from '@/components/ui/TeamMark'
+import { TeamMark } from '@/components/ui/TeamMark'
+import { teamNameOf } from '@/lib/teams'
 
 /** One team row: mark, name, score. `strong` marks the batting team. */
 export function ScoreLine({
@@ -21,7 +22,7 @@ export function ScoreLine({
       <span
         className={`min-w-0 flex-1 truncate font-semibold ${size === 'lg' ? 'text-[17px]' : 'text-[15px]'}`}
       >
-        <TeamName code={code} className="hidden min-[360px]:inline" />
+        <span className="hidden min-[360px]:inline">{teamNameOf(m.names, code)}</span>
         <span className="min-[360px]:hidden">{code}</span>
       </span>
       {inns.length > 0 && (

@@ -37,11 +37,13 @@ export interface MatchSummary {
   state: MatchState
   status: string // "Australia need 47 runs from 34 balls"
   teams: [string, string] // [home, away] team codes
+  names?: Record<string, string> // team code → display name (providers know more teams than lib/teams.ts)
   innings: Innings[]
   winner?: string
   target?: number
   thisOver?: Ball[]
   winProb?: [number, number] // percentages, same order as teams
+  updatedAt?: string // when this data was fetched from the provider
 }
 
 export interface BatterLine {
@@ -108,6 +110,7 @@ export interface SeriesMatchRef {
 export interface Series {
   id: string
   name: string
+  names?: Record<string, string>
   format: Format
   teams: [string, string]
   startDate: string

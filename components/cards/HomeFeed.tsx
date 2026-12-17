@@ -2,7 +2,9 @@
 
 import { useMemo, useState } from 'react'
 import type { MatchSummary } from '@/lib/model'
-import { team } from '@/lib/teams'
+import { teamNameOf } from '@/lib/teams'
+import { useLive } from '@/hooks/useLive'
+import { Freshness } from '@/components/ui/Freshness'
 import { SearchIcon } from '@/components/ui/Icons'
 import { LiveCard } from './LiveCard'
 import { ResultRow } from './ResultRow'
@@ -27,22 +29,23 @@ function matches(m: MatchSummary, f: FilterKey, q: string) {
     m.city,
     m.title,
     ...m.teams,
-    ...m.teams.map((t) => team(t).name),
+    ...m.teams.map((t) => teamNameOf(m.names, t)),
   ]
     .join(' ')
     .toLowerCase()
   return hay.includes(q)
 }
 
-export function HomeFeed({
-  live,
-  upcoming,
-  results,
-}: {
-  live: MatchSummary[]
-  upcoming: MatchSummary[]
-  results: MatchSummary[]
-}) {
+type HomeData = { live: MatchSummary[]; upcoming: MatchSummary[]; results: MatchSummary[] }
+
+export function HomeFeed({ initial }: { initial: HomeData }) {
+  const { data, isError } = useLive<HomeData>(
+    ['home'],
+    '/api/home',
+    initial,
+    initial.live.length ? 15000 : 120000,
+  )
+  const { live, upcoming, results } = data
   const [filter, setFilter] = useState<FilterKey>('all')
   const [query, setQuery] = useState('')
   const q = query.trim().toLowerCase()
@@ -92,9 +95,12 @@ export function HomeFeed({
 
       <div className="grid grid-cols-[minmax(0,1fr)] gap-6 pt-2 lg:grid-cols-12 lg:gap-8">
         <section aria-labelledby="live-h" className="min-w-0 lg:col-span-8">
-          <h2 id="live-h" className="sec-title mb-3">
-            Live now
-          </h2>
+          <div className="mb-3 flex items-baseline justify-between gap-3">
+            <h2 id="live-h" className="sec-title">
+              Live now
+            </h2>
+            {live.length > 0 && <Freshness at={live[0].updatedAt} failing={isError} />}
+          </div>
           {v.live.length ? (
             <div className="grid grid-cols-[minmax(0,1fr)] gap-4 md:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
               {v.live.map((m) => (

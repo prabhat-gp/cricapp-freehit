@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import type { MatchSummary } from '@/lib/model'
 import { useMounted } from '@/hooks/useMounted'
+import { seriesKey } from '@/lib/format'
 import { LiveCard } from './LiveCard'
 import { ResultRow } from './ResultRow'
 import { UpcomingRow } from './UpcomingRow'
@@ -20,20 +21,27 @@ const localYmd = (iso: string) => {
 /** Day strip (today in the middle) + that day's matches, in the viewer's time zone. */
 export function FixturesView({
   matches,
-  today,
-  series,
+  today: serverToday,
+  series: allSeries,
 }: {
   matches: MatchSummary[]
   today: string
   series: { id: string; name: string }[]
 }) {
   const mounted = useMounted()
-  const [day, setDay] = useState(today)
+  // Server knows UTC "today"; the browser switches to the viewer's own date after hydration.
+  const [picked, setDay] = useState<string | null>(null)
+  const today = mounted ? localYmd(new Date().toISOString()) : serverToday
+  const day = picked ?? today
   const [sid, setSid] = useState<string | null>(null)
   const days = [-2, -1, 0, 1, 2, 3].map((n) => addDays(today, n))
   const keyOf = (m: MatchSummary) => (mounted ? localYmd(m.startsAt) : m.startsAt.slice(0, 10))
-  const inSeries = (m: MatchSummary) => !sid || m.seriesId === sid
+  const inSeries = (m: MatchSummary) => !sid || seriesKey(m.seriesName) === sid
   const list = matches.filter((m) => keyOf(m) === day && inSeries(m))
+  const inStrip = new Set(
+    matches.filter((m) => days.includes(keyOf(m))).map((m) => seriesKey(m.seriesName)),
+  )
+  const series = allSeries.filter((s) => inStrip.has(s.id))
 
   return (
     <div className="grid grid-cols-[minmax(0,1fr)] gap-5 lg:grid-cols-[240px_minmax(0,1fr)] lg:gap-8">
